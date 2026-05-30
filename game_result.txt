@@ -1,0 +1,13 @@
+Werewolf Game Result
+Winner: Villagers
+
+Final Player Status:
+Sumaya - Villager - Dead
+Azaidda - Villager - Alive
+Dipto - Villager - Alive
+fahim_faysal - Villager - Alive
+ornisha - Villager - Dead
+tanvir - Villager - Alive
+eifa - Villager - Dead
+shauun - Werewolf - Dead
+baivabSir - Werewolf - Dead
